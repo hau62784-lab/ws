@@ -1,0 +1,12 @@
+{
+  "name": "autopick-ws-relay",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server/websocket-relay.js",
+  "scripts": {
+    "start": "node server/websocket-relay.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
